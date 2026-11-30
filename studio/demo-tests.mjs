@@ -1,0 +1,5 @@
+import test from "node:test";import assert from "node:assert/strict";import {quoteTotals,dashboardSummary,cleanRows,csv,sample,dirty} from "./demo-core.mjs";
+test("quote arithmetic",()=>assert.deepEqual(quoteTotals([{qty:2,price:50},{qty:1,price:25}],20,10),{subtotal:125,discount:12.5,tax:22.5,total:135}));
+test("negative and fractional amounts",()=>{assert.equal(quoteTotals([{qty:-1,price:90},{qty:1,price:-30}]).total,0);assert.equal(quoteTotals([{qty:3,price:.1}]).total,.3)});
+test("dashboard filters",()=>{assert.equal(dashboardSummary(sample,"Jan","Web").revenue,2140);assert.equal(dashboardSummary(sample).rows.length,12);assert.equal(dashboardSummary(sample,"X").revenue,0)});
+test("cleanup and CSV",()=>{assert.equal(cleanRows(dirty).duplicates,2);assert.equal(cleanRows(dirty,{deduplicate:false}).rows.length,6);assert.equal(csv([{a:'a"b'}],["a"]),'"a"\r\n"a""b"')});
