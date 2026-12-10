@@ -1,40 +1,45 @@
-# Graphite Violet — Independent digital portfolio
+# Digital Works
 
-An original, ready-to-deploy static portfolio using graphite, muted violet, careful typography, and real interactive demos. No third-party fonts, analytics, cookies, or frameworks.
+![Digital Works — Built with care. Made to work.](assets/aurora-banner.svg)
 
-## What is real and functional
-- `index.html`: complete home, 3 demo links, 6 service categories, process, and client-brief builder.
-- `services.html`: **68 possibilities**, filterable and searchable; clear statuses on planned vs demo-ready work.
-- `tools/csv-cleaner/`: working local CSV/TSV cleanup demo, including JavaScript.
-- `tools/subtitle-tool/`: working subtitle timing and format conversion demo.
-- `tools/web-fixes/`: a **fictional** responsive web project demo, not a paying client's work.
-- `assets/site.css`, `assets/site.js`, `assets/services.json`, optimized project screenshots, social preview and SVG favicon.
+[Visit portfolio](https://tra1er.github.io/digital-work-portfolio/) · [Services](https://tra1er.github.io/digital-work-portfolio/services.html) · [Ko-fi](https://ko-fi.com/digitalworks1)
 
-## Important: not a live shop yet
-No payment checkout, real email contact address, testimonials, order processing, or client work history is claimed. The request form **only copies a brief**; it does not send or collect data. This avoids silently losing customer enquiries. A real contact link/marketplace listing should be added before promotion to strangers.
+Independent development portfolio for websites, applications, automation and data workflows. The Aurora visual identity uses a near-black canvas, a purple-to-emerald spectrum and restrained motion.
 
-The existing CSV and subtitle demos were previously tested locally, but should be reviewed again with buyer samples and client permission before any paid delivery. The website demo is fictional and has no real payments or bookings.
+## Explore the work
 
-## Deploy on GitHub Pages (new repository)
-1. Create a **new public GitHub repository** (e.g. `digital-work-portfolio`) at https://github.com/new. Don't reuse an unrelated existing project.
-2. Upload the contents of this folder to its root, preserving all subfolders. `index.html` must be at the root.
-3. In the repository, visit **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then Save.
-4. Wait for GitHub to display a real deployed URL and test the `services.html` page and all 3 demos. For a normal project repository, URL typically has the form `https://USERNAME.github.io/REPOSITORY/` — do not treat this as confirmed until published.
-5. When a payment/communications channel is approved, add it in the header and request section. Do not publish private customer files, payment credentials or identity documents.
+| Project | Demonstration |
+| --- | --- |
+| [Northline Supply](demo-store.html) | Storefront, product variants, shopping bag and simulated checkout |
+| [Stockroom](demo-operations.html) | Inventory management, search and export |
+| [Haven Studio](demo-bookings.html) | Service website and simulated booking flow |
+| [Workboard](demo-projects.html) | Project pipeline, task editing and local persistence |
 
-## Preview locally
-Open `index.html` directly for the home page and demos. The `services.html` page fetches JSON and therefore **requires a local HTTP server** or GitHub Pages. With Python available, run from this folder: `python -m http.server 8000` and visit `http://localhost:8000/`.
+These are fictional, self-contained demonstrations, not paid client case studies or live businesses.
 
-## Price and scope policy
-All pricing is an **illustrative starting price** for a tightly scoped task. Confirm the deliverable, complexity, rights to supplied material, client privacy permissions, revision count, and payment protection before accepting. Larger projects receive separate quotes. Use AI assistance only when permitted by the customer and relevant platform.
+## Open-source tools
 
-## Accessibility and privacy
-Semantic HTML, visible keyboard focus, contrast-conscious typography, reduced-motion preference, no automatic network requests to third parties. The catalog JSON is loaded from the same origin. The brief builder is local-only. No credentials or contact addresses are embedded.
+- [DevReclaim](https://github.com/Tra1er/devreclaim) — read-only developer storage scanner.
+- [PackProof](https://github.com/Tra1er/packproof) — file inspection and verified ZIP packaging.
 
-## Source
-Service ideas, demo names and status descriptions were adapted from the prior AI 20$ Back launch kit. This site intentionally uses a neutral identity rather than a new brand name.
+## Run locally
 
+From the repository root:
 
-## Public demo policy (November 2026)
+```sh
+python -m http.server 8000
+````
 
-The CSV and subtitle public paths now display fictional before-and-after samples only. They no longer take arbitrary uploads or export processed user files. This helps keep paid service offerings focused on custom processing, review and delivery rather than offering the entire service free. Earlier revisions of the JavaScript utilities remain accessible in public Git history; GitHub Pages is not suitable for protecting proprietary source code. For any actual private workflow, use a private repository or local offline code. Orders and payments are handled through https://ko-fi.com/digitalworks1 and confirmed individually.
+Open http://localhost:8000. The site uses static HTML, CSS and JavaScript; no frontend build is required. GitHub Pages serves the main branch.
+
+## Design and maintenance
+
+- `assets/portfolio-v2.css`: base layout and components.
+- `assets/refinement.css`: showcase layouts and Aurora theme tokens, responsive adjustments and reduced-motion support.
+- `assets/portfolio-v2.js`: navigation and enquiry form.
+- `assets/demo-suite.mjs`: interactive demo behavior.
+- `assets/aurora-banner.svg`: studio branding.
+
+The enquiry form opens a prefilled email or copies a brief. It does not submit data to a backend. Project scope, price, delivery and payment are agreed individually; do not enter sensitive information into the public demos. The portfolio is not an automated payment or order-processing system.
+
+See [PORTFOLIO_V3.md](PORTFOLIO_V3.md) for prior implementation details. The [profile README template](GITHUB-PROFILE.md) can be used in the public `Tra1er/Tra1er` profile repository.
