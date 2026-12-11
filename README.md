@@ -19,8 +19,8 @@ These are fictional, self-contained demonstrations, not paid client case studies
 
 ## Open-source tools
 
-- [DevReclaim](https://github.com/Tra1er/devreclaim) — read-only developer storage scanner.
-- [PackProof](https://github.com/Tra1er/packproof) — file inspection and verified ZIP packaging.
+- [DevReclaim](https://github.com/Tra1er/devreclaim) — read-only developer storage scanner. [Download v0.1.0 preview](https://github.com/Tra1er/devreclaim/releases/tag/v0.1.0).
+- [PackProof](https://github.com/Tra1er/packproof) — file inspection and verified ZIP packaging. [Download v0.1.0 preview](https://github.com/Tra1er/packproof/releases/tag/v0.1.0).
 
 ## Run locally
 
@@ -28,7 +28,7 @@ From the repository root:
 
 ```sh
 python -m http.server 8000
-````
+```
 
 Open http://localhost:8000. The site uses static HTML, CSS and JavaScript; no frontend build is required. GitHub Pages serves the main branch.
 
